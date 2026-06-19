@@ -56,9 +56,9 @@ python calculator.py
 ## 👤 Author
 
 **Your Name**  
-📧 your.email@gmail.com  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile)  
-🐙 [GitHub](https://github.com/yourusername)
+📧 rajukumardeewan313@gmail.com 
+🔗 [LinkedIn](https://www.linkedin.com/in/raju-kumar-deewan-4893b231b?utm_source=share_via&utm_content=profile&utm_medium=member_android)  
+🐙 [GitHub](https://github.com/rajukumardeewan313-eng)
 
 ---
 ⭐ If you found this helpful, give it a star!
